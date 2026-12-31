@@ -43,6 +43,11 @@ FROM stg_hr_employee_attrition;
 =======================
 -- Completed initial HR data exploration and quality checks
 
+=======================
+
+-- Renaming 'Age' column
+ALTER TABLE stg_hr_employee_attrition
+CHANGE COLUMN `ï»¿Age` Age INT;
 
 
 
