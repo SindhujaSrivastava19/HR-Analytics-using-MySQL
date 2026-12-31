@@ -1,6 +1,6 @@
 
 -- ==========================================
--- Database Creation
+-- STEP - 1: Database Creation
 -- ==========================================
 
 CREATE DATABASE hr_analytics;
