@@ -1,7 +1,6 @@
 
 -- ==========================================
--- HR ANALYTICS PROJECT
--- Step 1: Database Creation
+-- Database Creation
 -- ==========================================
 
 CREATE DATABASE hr_analytics;
